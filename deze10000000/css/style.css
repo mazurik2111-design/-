@@ -1,14 +1,15 @@
-.profile h3{
+.card h2{
     margin: 0 0 9px;
     font-size: 21px;
     font-weight: 600;
     line-height: 1.2;
     color: #111;
 }
-.profile p{
+.card p{
     margin: 0;
     font-size: 15px;
     line-height: 1.4;
     color: #111;
     opacity: 0.95;
 }
+/* card=profile */
